@@ -7,6 +7,18 @@ Created and maintained by [Zach Shallbetter](https://zachshallbetter.com/) ·
 [creativemcp.com](https://creativemcp.com) · [Docs](https://creativemcp.com/docs/) ·
 [Series repo and catalogue](https://github.com/zachshallbetter/creative-mcp)
 
+## Status
+
+Each formula is pinned to a tagged release, installed from a tag archive or the npm registry rather than tracking `main` (unless you pass `--HEAD`):
+
+| Formula | Pinned version | Source |
+| --- | --- | --- |
+| `creative-mcp` | `cli-v0.2.3` | [creative-mcp](https://github.com/zachshallbetter/creative-mcp) tag archive |
+| `adobe-mcp` | `0.3.0` | [`adobe-mcp-suite`](https://www.npmjs.com/package/adobe-mcp-suite) on npm |
+| `blender-mcp` | `v0.5.1` | [blender-mcp-rs](https://github.com/zachshallbetter/blender-mcp-rs) tag archive |
+
+These are 0.x tools; expect changes between versions.
+
 ## Install
 
 ```sh
