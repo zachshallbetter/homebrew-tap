@@ -9,13 +9,14 @@ Created and maintained by [Zach Shallbetter](https://zachshallbetter.com/) ·
 
 ## Status
 
-Each formula is pinned to a tagged release, installed from a tag archive or the npm registry rather than tracking `main` (unless you pass `--HEAD`):
+Homebrew installs the pinned source by default. The Creative MCP and Blender MCP formulae also support
+`--HEAD` to build from `main`. Adobe MCP installs from npm.
 
 | Formula | Pinned version | Source |
 | --- | --- | --- |
-| `creative-mcp` | `cli-v0.2.3` | [creative-mcp](https://github.com/zachshallbetter/creative-mcp) tag archive |
-| `adobe-mcp` | `0.3.0` | [`adobe-mcp-suite`](https://www.npmjs.com/package/adobe-mcp-suite) on npm |
-| `blender-mcp` | `v0.5.1` | [blender-mcp-rs](https://github.com/zachshallbetter/blender-mcp-rs) tag archive |
+| [`creative-mcp`](Formula/creative-mcp.rb) | `cli-v0.2.3` | [creative-mcp](https://github.com/zachshallbetter/creative-mcp) tag archive |
+| [`adobe-mcp`](Formula/adobe-mcp.rb) | `0.3.0` | [`adobe-mcp-suite`](https://www.npmjs.com/package/adobe-mcp-suite) on npm |
+| [`blender-mcp`](Formula/blender-mcp.rb) | `v0.5.1` | [blender-mcp-rs](https://github.com/zachshallbetter/blender-mcp-rs) tag archive |
 
 These are 0.x tools; expect changes between versions.
 
