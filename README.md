@@ -1,7 +1,8 @@
 # zachshallbetter/tap
 
-Homebrew formulae for [Creative MCP](https://creativemcp.com): Model Context Protocol
-servers that let AI assistants drive Adobe creative apps and Blender on your Mac.
+**Install Creative MCP servers on macOS with Homebrew.** This tap distributes formulae for connecting AI assistants to Adobe applications and Blender.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Created and maintained by [Zach Shallbetter](https://zachshallbetter.com/) ·
 [creativemcp.com](https://creativemcp.com) · [Docs](https://creativemcp.com/docs/) ·
