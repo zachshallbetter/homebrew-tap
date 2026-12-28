@@ -1,8 +1,8 @@
 class BlenderMcp < Formula
   desc "Rust-native Model Context Protocol server and spatial agent engine for Blender"
   homepage "https://creativemcp.com/docs/implementations/blender.html"
-  url "https://github.com/zachshallbetter/blender-mcp-rs/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "6cc19c3c20d8e1023687d84041d39430fea0d0126bb370de1abf19cb0bccfef8"
+  url "https://github.com/zachshallbetter/blender-mcp-rs/archive/refs/tags/v0.5.2.tar.gz"
+  sha256 "7b277750c665e27c98abf0b7728f3c13d6a1f5110b2d7c205e4e401e124b401d"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/zachshallbetter/blender-mcp-rs.git", branch: "main"
 
